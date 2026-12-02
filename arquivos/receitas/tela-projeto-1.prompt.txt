@@ -1,0 +1,5 @@
+A realistic desktop screenshot (16:10, 1600 x 1000) of a modern web app: the control panel of an AI sales agent that answers an auto parts store's customers on WhatsApp. Fictional brand "Mostrador Ágil" (the name appears once, small, in the top-left of the app).
+
+Layout: dark interface (near-black #0f0d0e panels, thin borders), a left sidebar with a few icon items; in the middle a WhatsApp-style conversation between a customer and the agent (short Latin American Spanish messages like "¿Tienen balatas para un Aveo 2019?" and the agent replying with two product options and prices in US dollars, like "US$ 29.90"); on the right a column of cards: "Ventas de hoy" with a number, a small line chart in orange-red, a list of "Pedidos" with statuses. Accent color: warm orange-red #ff4a1c. Clean typography (a geometric sans), generous spacing, looks like a real shipped SaaS product.
+
+Flat screenshot, straight on, filling the whole frame, no device, no browser chrome, no perspective. Keep text short and correctly spelled in Latin American Spanish. No real brand logos.

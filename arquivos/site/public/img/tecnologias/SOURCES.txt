@@ -1,0 +1,70 @@
+Logotipos de sus respectivas marcas. Los archivos se sirven localmente.
+ROS y ROS 2 comparten la marca ROS; DJI Tello se representa con la marca DJI.
+Anomalib: icono recortado del SVG oficial, con una silueta adicional para la vista monocromática.
+
+python: https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg
+openai: https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openai.svg
+googlegemini: https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gemini-color.svg
+claude: https://github.com/simple-icons/simple-icons/blob/develop/icons/claude.svg
+ollama: https://github.com/simple-icons/simple-icons/blob/develop/icons/ollama.svg
+groq: https://github.com/simple-icons/simple-icons/blob/develop/icons/groq.svg
+yolo: https://github.com/simple-icons/simple-icons/blob/develop/icons/yolo.svg
+opencv: https://github.com/simple-icons/simple-icons/blob/develop/icons/opencv.svg
+ros: https://github.com/simple-icons/simple-icons/blob/develop/icons/ros.svg
+arduino: https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg
+raspberrypi: https://raw.githubusercontent.com/devicons/devicon/master/icons/raspberrypi/raspberrypi-original.svg
+microbit: https://github.com/simple-icons/simple-icons/blob/develop/icons/microbit.svg
+cplusplus: https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg
+dji: https://github.com/simple-icons/simple-icons/blob/develop/icons/dji.svg
+react: https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg
+nextdotjs: https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg
+typescript: https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg
+javascript: https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg
+nodedotjs: https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg
+php: https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg
+fastapi: https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg
+flutter: https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg
+threedotjs: https://raw.githubusercontent.com/devicons/devicon/master/icons/threejs/threejs-original.svg
+gsap: https://github.com/simple-icons/simple-icons/blob/develop/icons/gsap.svg
+n8n: https://github.com/simple-icons/simple-icons/blob/develop/icons/n8n.svg
+docker: https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg
+git: https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg
+github: https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg
+playwright: https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg
+selenium: https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg
+whatsapp: https://github.com/simple-icons/simple-icons/blob/develop/icons/whatsapp.svg
+supabase: https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg
+postgresql: https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg
+mysql: https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg
+wordpress: https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg
+woocommerce: https://raw.githubusercontent.com/devicons/devicon/master/icons/woocommerce/woocommerce-original.svg
+anomalib: https://raw.githubusercontent.com/open-edge-platform/anomalib/main/docs/source/_static/images/logos/anomalib-wide-blue.svg
+
+Licencias incluidas: Simple Icons CC0, Devicon MIT, Lobe Icons MIT, Anomalib Apache-2.0. Las marcas pertenecen a sus titulares.
+
+Versiones monocromáticas: Simple Icons (CC0), glyphs de la misma marca, para preservar huecos y letras en plata.
+python-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/python.svg
+arduino-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/arduino.svg
+raspberrypi-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/raspberrypi.svg
+cplusplus-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/cplusplus.svg
+nextdotjs-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/nextdotjs.svg
+typescript-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/typescript.svg
+javascript-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/javascript.svg
+nodedotjs-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/nodedotjs.svg
+php-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/php.svg
+fastapi-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/fastapi.svg
+flutter-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/flutter.svg
+threedotjs-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/threedotjs.svg
+docker-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/docker.svg
+github-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/github.svg
+selenium-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/selenium.svg
+supabase-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/supabase.svg
+postgresql-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/postgresql.svg
+mysql-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/mysql.svg
+wordpress-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/wordpress.svg
+woocommerce-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/woocommerce.svg
+git-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/git.svg
+react-mono.svg: https://github.com/simple-icons/simple-icons/blob/develop/icons/react.svg
+
+OpenCV (color): https://github.com/opencv/opencv/blob/5.x/docs_sphinx/_static/opencv-logo.svg
+OpenCV (mono): https://github.com/simple-icons/simple-icons/blob/develop/icons/opencv.svg

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>YEVRA · AI & Robotics Architect | Full Stack Developer</title>
+    <meta name="description" content="YEVRA — AI &amp; Robotics Architect | Full Stack Developer. Diseño sistemas inteligentes. Construyo el futuro. Tkila Intelligence Labs." />
+    <meta name="theme-color" content="#08090B" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!-- en el dev de Vite el CSS entra por el JS: el body espera oculto hasta src/estilo.js (o 6 s, si algo falla), y nada
+         hace transición del estilo por defecto del navegador al de la página -->
+    <style>html { background: #08090B; } html:not(.com-estilo) body { visibility: hidden; animation: mostra 0s 6s forwards; } @keyframes mostra { to { visibility: visible; } } html:not(.assentou) *, html:not(.assentou) ::before, html:not(.assentou) ::after { transition: none !important; }</style>
+    <noscript><style>body { visibility: visible !important; animation: none; }</style></noscript>
+    <link rel="preload" as="image" href="/img/yevra-perfil.webp" fetchpriority="high" />
+    <script>
+      // ?reel (o ?reel=0.75): para grabar la pantalla con el celular. Baja solo el blanco de las letras (por defecto 0.82,
+      // entre 0.5 y 1) y oculta la barra de desplazamiento; el resto de la página queda igual.
+      (function () {
+        var r = new URLSearchParams(location.search).get('reel');
+        if (r === null) return;
+        var k = Math.min(1, Math.max(0.5, parseFloat(r) || 0.82));
+        document.documentElement.classList.add('reel');
+        document.documentElement.style.setProperty('--reel', k);
+      })();
+    </script>
+    <script>
+      // "monta": los agentes construyen la página frente a quien la ve. "pronto": la página ya abre armada
+      // (?pronto en la URL o movimiento reducido). Si el motion no carga en 5 s, la página aparece lista.
+      // SEM_AGENTES = true: el sitio abre siempre armado, sin los cursores y sin la barra del pie (el portafolio sin el efecto).
+      (function () {
+        var SEM_AGENTES = false;
+        var r = document.documentElement;
+        var pronto = SEM_AGENTES || /[?&]pronto\b/.test(location.search) || matchMedia('(prefers-reduced-motion: reduce)').matches;
+        r.classList.add('js', pronto ? 'pronto' : 'monta');
+        if (SEM_AGENTES) r.classList.add('sem-agentes');
+        if (matchMedia('(hover: none)').matches) r.classList.add('toque');
+        if (!pronto) setTimeout(function () { if (!window.__enxame) { r.classList.remove('monta'); r.classList.add('pronto'); } }, 5000);
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- @secao icones -->
+    <!-- @secao nav -->
+    <main>
+      <!-- @secao hero -->
+      <!-- @secao projetos -->
+      <!-- @secao sobre -->
+      <!-- @secao trajetoria -->
+      <!-- @secao contato -->
+    </main>
+    <!-- @secao barra -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

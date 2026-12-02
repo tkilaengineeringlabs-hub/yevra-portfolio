@@ -1,0 +1,65 @@
+<!-- 04 Contacto: el cierre. Título y llamado a la izquierda, canales al centro, la tarjeta inclinada del replay a la
+     derecha (el play arma la página de nuevo; sin los agentes, SEM_AGENTES en el index.html, la tarjeta habla del sitio
+     a la medida y la flecha lleva a los proyectos: los data-com-agentes salen y los data-sem-agentes entran, contato.css); abajo, el formulario en acordeón y el pie de página. Cuando termina de
+     armarse (data-fecho), los agentes entran en una fila que pasea suelta por la pantalla, lejos del texto. -->
+<section class="secao contato" id="contato" data-montagem="contato" data-reforco="1" data-fecho>
+  <div class="contato__quadro" data-camada="quadro" aria-hidden="true"></div>
+  <div class="secao__dentro">
+    <div class="contato__grade">
+      <div class="contato__chamada">
+        <span class="secao__rotulo" data-camada="texto">04 / Tu próximo proyecto</span>
+        <h2 class="titulo-cond contato__titulo"><span data-camada="texto" data-ajusta="-52,0">Cuéntame qué</span><br /><span data-camada="texto">se repite<span class="pq">.</span></span></h2>
+        <p class="contato__texto" data-camada="texto">Diseño sistemas inteligentes. Construyo el futuro. Contacto [completar].</p>
+        <a class="contato__cta" href="#contato">
+          <span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-ne"/></svg></span>
+          <span data-camada="texto">Empezar una conversación</span>
+        </a>
+      </div>
+
+      <ul class="contato__canais" data-duplica>
+        <li><a class="canal" href="#contato"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-email"/></svg></span><span class="canal__txt"><span data-camada="texto">Correo</span><strong data-camada="texto">[completar]</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><a class="canal" href="https://wa.me/" target="_blank" rel="noopener"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-zap"/></svg></span><span class="canal__txt"><span data-camada="texto">WhatsApp</span><strong data-camada="texto">Enviar un mensaje</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><a class="canal" href="https://cal.com/" target="_blank" rel="noopener"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-agenda"/></svg></span><span class="canal__txt"><span data-camada="texto">Agenda</span><strong data-camada="texto">30 min de diagnóstico</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><a class="canal" href="https://github.com/" target="_blank" rel="noopener"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-github"/></svg></span><span class="canal__txt"><span data-camada="texto">GitHub</span><strong data-camada="texto">[completar]</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><a class="canal" href="https://www.linkedin.com/" target="_blank" rel="noopener"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-linkedin"/></svg></span><span class="canal__txt"><span data-camada="texto">LinkedIn</span><strong data-camada="texto">[completar]</strong></span><svg class="ico canal__seta" aria-hidden="true"><use href="#u-ne"/></svg></a></li>
+        <li><p class="canal"><span class="anel" data-camada="bloco" aria-hidden="true"><svg class="ico"><use href="#u-local"/></svg></span><span class="canal__txt"><span data-camada="texto">Dónde</span><strong data-camada="texto">Remoto</strong></span></p></li>
+      </ul>
+
+      <figure class="replay" data-alvo>
+        <div class="replay__card" data-camada="bloco">
+          <span class="replay__marca" data-camada="texto">Tkila Intelligence Labs</span>
+          <span class="replay__tipo" data-camada="texto" data-com-agentes>Replay</span>
+          <span class="replay__tipo" data-sem-agentes>Al aire</span>
+          <p class="replay__grande" data-com-agentes><span data-camada="texto">Armada</span><br /><span class="vermelho" data-camada="texto">en vivo.</span></p>
+          <p class="replay__grande" data-sem-agentes><span>A la medida</span><br /><span class="vermelho">y al aire.</span></p>
+          <button class="replay__play" type="button" aria-label="Armar la página de nuevo" data-camada="bloco" data-com-agentes><svg class="ico" aria-hidden="true"><use href="#u-play"/></svg></button>
+          <a class="replay__play" href="#projetos" aria-label="Ver los proyectos" data-sem-agentes><svg class="ico" aria-hidden="true"><use href="#u-ne"/></svg></a>
+        </div>
+        <figcaption class="replay__legenda" data-camada="texto" data-com-agentes>Esta página · armada por agentes</figcaption>
+        <figcaption class="replay__legenda" data-sem-agentes>Esta página · hecha a la medida</figcaption>
+      </figure>
+    </div>
+
+    <details class="form">
+      <summary class="form__cab"><span data-camada="texto">Cuéntame de tu proyecto</span><i class="sanfona__sinal" aria-hidden="true"></i></summary>
+      <form class="form__corpo" data-contacto-pendiente action="#contato" method="post" enctype="text/plain">
+        <label><span>Nombre</span><input name="nome" type="text" autocomplete="name" required /></label>
+        <label><span>Correo</span><input name="email" type="email" autocomplete="email" required /></label>
+        <label class="form__largo"><span>¿Qué se repite cada semana?</span><textarea name="tarefa" rows="3" required></textarea></label>
+        <button class="form__enviar" type="submit">Enviar <svg class="ico" aria-hidden="true"><use href="#u-dir"/></svg></button>
+      </form>
+    </details>
+  </div>
+
+  <footer class="rodape">
+    <a class="rodape__marca sel" href="#topo" data-camada="texto">YEVRA<span class="pq">.</span></a>
+    <p class="rodape__texto" data-camada="texto">© 2026 YEVRA · Tkila Intelligence Labs.</p>
+    <ul class="rodape__links">
+      <li><a class="sel" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-github"/></svg></a></li>
+      <li><a class="sel" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-linkedin"/></svg></a></li>
+      <li><a class="sel" href="#contato" aria-label="Correo" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-email"/></svg></a></li>
+      <li><a class="sel" href="#topo" aria-label="Volver arriba" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-topo"/></svg></a></li>
+    </ul>
+  </footer>
+  <p class="sr-only" aria-live="polite" data-aviso></p>
+</section>

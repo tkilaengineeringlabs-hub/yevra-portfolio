@@ -1,0 +1,22 @@
+<!-- Barra de los agentes: fija abajo. Escaneando → conteo de capas armadas; Tour desplaza la página solo armando
+     cada sección; la velocidad cambia entre 1×, 2× y 4×; el último botón arma todo de nuevo. -->
+<div class="barra" data-estado="escaneando" role="group" aria-label="Agentes armando la página">
+  <div class="barra__scan" aria-hidden="true">
+    <span>Escaneando la página…</span>
+    <i class="barra__trilho"><i></i></i>
+  </div>
+  <div class="barra__info">
+    <span class="barra__avatares" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="barra__agentes"><b>18</b> agentes</span>
+    <span class="barra__camadas"><b class="barra__feitas">0</b> / <span class="barra__total">0</span><span class="barra__palavra"> capas</span></span>
+    <span class="barra__fim"><span class="barra__palavra">Armada por </span><b class="barra__fim-n">18</b> agentes en <b class="barra__fim-t">0 s</b></span>
+    <i class="barra__trilho barra__progresso" aria-hidden="true"><i></i></i>
+  </div>
+  <span class="barra__acoes">
+    <button class="barra__btn barra__tour" type="button" aria-pressed="false">Tour</button>
+    <button class="barra__btn barra__vel" type="button" aria-label="Velocidad de los agentes: 1×">1×</button>
+    <button class="barra__btn barra__refaz" type="button" aria-label="Armar la página de nuevo">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15.6 10.4a5.6 5.6 0 1 1-1.7-4.6" /><path d="M14.4 2.9v3.4H11" /></svg>
+    </button>
+  </span>
+</div>

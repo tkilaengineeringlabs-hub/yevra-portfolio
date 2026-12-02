@@ -1,0 +1,261 @@
+<!-- 01 Proyectos: encabezado, filtro en pestañas con búsqueda, tres tarjetas (captura, número rojo, nombre,
+     categoría/año) y la franja de las herramientas. Las tarjetas se arman en paralelo; después un agente prueba el filtro. -->
+<section class="secao projetos" id="projetos" data-montagem="projetos" data-reforco="4">
+  <div class="secao__dentro">
+    <div class="secao__topo">
+      <div>
+        <span class="secao__rotulo" data-camada="texto">01 / Proyectos · demo</span>
+        <h2 class="titulo-grot" data-camada="texto" data-ajusta="64,0">Proyectos por completar<span class="pq">.</span></h2>
+      </div>
+      <a class="link-seta sel" href="#trajetoria" data-camada="texto"><span>Todos los proyectos</span> <svg class="ico" aria-hidden="true"><use href="#u-dir"/></svg></a>
+    </div>
+
+    <div class="projetos__barra">
+      <div class="abas filtro" role="group" aria-label="Filtrar proyectos" data-teste="1,0">
+        <button class="aba" type="button" data-filtro="todos" aria-pressed="true" data-camada="texto">Todos</button>
+        <button class="aba" type="button" data-filtro="agentes" aria-pressed="false" data-camada="texto">Agentes</button>
+        <button class="aba" type="button" data-filtro="automacao" aria-pressed="false" data-camada="texto">Automatización</button>
+        <button class="aba" type="button" data-filtro="dados" aria-pressed="false" data-camada="texto">Datos</button>
+      </div>
+      <label class="busca">
+        <svg class="ico" aria-hidden="true"><use href="#u-busca"/></svg>
+        <span class="busca__rotulo" data-camada="texto">Buscar</span>
+        <input class="busca__campo" type="search" placeholder="Nombre o categoría" autocomplete="off" data-camada="bloco" />
+      </label>
+    </div>
+
+    <ul class="projetos__grade" data-duplica>
+      <li class="projeto" data-tipo="agentes" data-busca="mostrador ágil agente agentes whatsapp ventas autopartes refacciones">
+        <a class="projeto__link" href="#bastidor">
+          <span class="projeto__img" data-camada="foto"><img src="/img/proj-balcao.webp" width="1600" height="1000" alt="Panel del agente de ventas de Mostrador Ágil, con una conversación en WhatsApp y los pedidos del día" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Agente</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">01</strong>
+            <span class="projeto__nome" data-camada="texto">Mostrador Ágil</span>
+            <span class="projeto__meta" data-camada="texto">Agentes / 2025</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+      <li class="projeto" data-tipo="automacao" data-busca="cobranza amable automatización cobranza recordatorios whatsapp correo sitio">
+        <a class="projeto__link" href="#trajetoria">
+          <span class="projeto__img" data-camada="foto"><img src="/img/proj-cobranca.webp" width="1600" height="1000" alt="Sitio de Cobranza Amable en modo oscuro, con el título Recordar sin incomodar y un recordatorio de pago en el celular" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Sitio + automatización</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">02</strong>
+            <span class="projeto__nome" data-camada="texto">Cobranza Amable</span>
+            <span class="projeto__meta" data-camada="texto">Automatización / 2024</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+      <li class="projeto" data-tipo="dados" data-busca="medidor datos panel costo ia gasto agentes">
+        <a class="projeto__link" href="#trajetoria">
+          <span class="projeto__img" data-camada="foto"><img src="/img/proj-custo.webp" width="1600" height="1000" alt="Panel de Medidor en modo oscuro, con el gasto del mes y el costo por tarea de cada agente" loading="lazy" decoding="async" /></span>
+          <span class="projeto__etiqueta" data-camada="texto">Panel</span>
+          <span class="projeto__pe" data-camada="bloco">
+            <strong class="projeto__num" data-camada="texto">03</strong>
+            <span class="projeto__nome" data-camada="texto">Medidor</span>
+            <span class="projeto__meta" data-camada="texto">Datos / 2026</span>
+            <svg class="ico projeto__seta" aria-hidden="true"><use href="#u-ne"/></svg>
+          </span>
+        </a>
+      </li>
+    </ul>
+    <p class="projetos__vazio" hidden>Ningún proyecto con ese nombre. <button type="button" class="projetos__limpa">Borrar la búsqueda</button></p>
+  </div>
+
+  <!-- herramientas: franja que corre sola (pausa, flechas) y "ver todas" abre la cuadrícula con los nombres -->
+  <div class="secao__dentro ferramentas" data-montagem="ferramentas">
+    <div class="ferramentas__topo">
+      <div class="ferramentas__titulo"><h3 data-camada="texto">MI ECOSISTEMA TECNOLÓGICO</h3><p data-camada="texto">Inteligencia artificial, software, robótica e innovación.</p></div>
+      <div class="ferramentas__ctl">
+        <button class="ferramentas__todas" type="button" aria-expanded="false" aria-controls="ecossistema" data-camada="texto"><span class="ferramentas__todas-t">Ver todas</span> <svg class="ico" aria-hidden="true"><use href="#u-mais"/></svg></button>
+        <button class="ferramentas__btn ferramentas__pausa" type="button" aria-label="Pausar el carrusel" aria-pressed="false" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-pausa"/></svg></button>
+        <button class="ferramentas__btn" type="button" aria-label="Anterior" data-passo="-1" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-esq-v"/></svg></button>
+        <button class="ferramentas__btn" type="button" aria-label="Siguiente" data-passo="1" data-camada="bloco"><svg class="ico" aria-hidden="true"><use href="#u-dir-v"/></svg></button>
+      </div>
+    </div>
+    <div class="ferramentas__janela" id="ecossistema">
+      <ul class="ferramentas__trilho" aria-label="Tecnologías" data-duplica>
+        <li class="tecnologia" data-camada="bloco" data-categoria="IA" title="Python">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/python-mono.svg')"><img src="/img/tecnologias/python.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Python</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="IA" title="OpenAI">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/openai.svg')"><img src="/img/tecnologias/openai.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">OpenAI</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="IA" title="Gemini">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/googlegemini.svg')"><img src="/img/tecnologias/googlegemini.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Gemini</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="IA" title="Claude">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/claude.svg')"><img src="/img/tecnologias/claude.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Claude</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="IA" title="Ollama">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/ollama.svg')"><img src="/img/tecnologias/ollama.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Ollama</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="IA" title="Groq">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/groq.svg')"><img src="/img/tecnologias/groq.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Groq</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="IA" title="YOLO">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/yolo.svg')"><img src="/img/tecnologias/yolo.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">YOLO</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="IA" title="OpenCV">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/opencv-mono.svg')"><img src="/img/tecnologias/opencv.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">OpenCV</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="IA" title="Anomalib">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/anomalib-mono.svg')"><img src="/img/tecnologias/anomalib.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Anomalib</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Robótica" title="ROS">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/ros.svg')"><img src="/img/tecnologias/ros.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">ROS</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Robótica" title="ROS 2">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/ros.svg')"><img src="/img/tecnologias/ros.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">ROS 2</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Robótica" title="Arduino">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/arduino-mono.svg')"><img src="/img/tecnologias/arduino.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Arduino</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Robótica" title="Raspberry Pi">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/raspberrypi-mono.svg')"><img src="/img/tecnologias/raspberrypi.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Raspberry Pi</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Robótica" title="micro:bit">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/microbit.svg')"><img src="/img/tecnologias/microbit.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">micro:bit</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Robótica" title="C++">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/cplusplus-mono.svg')"><img src="/img/tecnologias/cplusplus.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">C++</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Robótica" title="DJI Tello">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/dji.svg')"><img src="/img/tecnologias/dji.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">DJI Tello</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="React">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/react-mono.svg')"><img src="/img/tecnologias/react.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">React</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="Next.js">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/nextdotjs-mono.svg')"><img src="/img/tecnologias/nextdotjs.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Next.js</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="TypeScript">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/typescript-mono.svg')"><img src="/img/tecnologias/typescript.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">TypeScript</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="JavaScript">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/javascript-mono.svg')"><img src="/img/tecnologias/javascript.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">JavaScript</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="Node.js">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/nodedotjs-mono.svg')"><img src="/img/tecnologias/nodedotjs.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Node.js</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="PHP">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/php-mono.svg')"><img src="/img/tecnologias/php.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">PHP</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="FastAPI">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/fastapi-mono.svg')"><img src="/img/tecnologias/fastapi.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">FastAPI</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="Flutter">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/flutter-mono.svg')"><img src="/img/tecnologias/flutter.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Flutter</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="Three.js">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/threedotjs-mono.svg')"><img src="/img/tecnologias/threedotjs.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Three.js</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Full Stack" title="GSAP">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/gsap.svg')"><img src="/img/tecnologias/gsap.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">GSAP</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Automatización" title="n8n">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/n8n.svg')"><img src="/img/tecnologias/n8n.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">n8n</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Automatización" title="Docker">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/docker-mono.svg')"><img src="/img/tecnologias/docker.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Docker</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Automatización" title="Git">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/git-mono.svg')"><img src="/img/tecnologias/git.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Git</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Automatización" title="GitHub">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/github-mono.svg')"><img src="/img/tecnologias/github.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">GitHub</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Automatización" title="Playwright">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/playwright.svg')"><img src="/img/tecnologias/playwright.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Playwright</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Automatización" title="Selenium">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/selenium-mono.svg')"><img src="/img/tecnologias/selenium.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Selenium</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Automatización" title="WhatsApp API">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/whatsapp.svg')"><img src="/img/tecnologias/whatsapp.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">WhatsApp API</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Datos y e-commerce" title="Supabase">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/supabase-mono.svg')"><img src="/img/tecnologias/supabase.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">Supabase</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Datos y e-commerce" title="PostgreSQL">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/postgresql-mono.svg')"><img src="/img/tecnologias/postgresql.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">PostgreSQL</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Datos y e-commerce" title="MySQL">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/mysql-mono.svg')"><img src="/img/tecnologias/mysql.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">MySQL</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Datos y e-commerce" title="WordPress">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/wordpress-mono.svg')"><img src="/img/tecnologias/wordpress.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">WordPress</span>
+        </li>
+        <li class="tecnologia" data-camada="bloco" data-categoria="Datos y e-commerce" title="WooCommerce">
+          <span class="tecnologia__logo" aria-hidden="true" style="--logo: url('/img/tecnologias/woocommerce-mono.svg')"><img src="/img/tecnologias/woocommerce.svg" width="44" height="44" alt="" decoding="async" /></span>
+          <span class="tecnologia__nome">WooCommerce</span>
+        </li>
+      </ul>
+      <div class="ferramentas__grupos" hidden></div>
+    </div>
+  </div>
+</section>
+
+<!-- Detrás de cámaras: del boceto al aire. Comparador arrastrable entre el wireframe y la pantalla final; ya armado, un
+     agente toma la manija y la arrastra de un lado al otro. -->
+<section class="secao bastidor" id="bastidor" data-montagem="bastidor">
+  <div class="secao__dentro bastidor__grade">
+    <div class="bastidor__texto">
+      <span class="secao__rotulo" data-camada="texto">Detrás de cámaras · demo</span>
+      <h2 class="titulo-cond bastidor__titulo"><span data-camada="texto">Del boceto<span class="pq">.</span></span> <span class="vermelho" data-camada="texto">Al aire.</span></h2>
+      <p class="bastidor__p" data-camada="texto">Una pantalla, todas las decisiones. Arrastra para ver cómo el boceto en cajas grises se vuelve una pantalla de ejemplo.</p>
+      <p class="bastidor__meta"><span data-camada="texto">Mostrador Ágil · agente de ventas / 2025</span><span data-camada="texto">Agente · panel · integraciones</span></p>
+    </div>
+    <div class="bastidor__peca">
+      <div class="comp" data-camada="foto" data-teste="arraste" data-ajusta="-70,44" style="--p: 50%">
+        <img class="comp__depois" src="/img/proj-balcao.webp" width="1600" height="1000" alt="Versión final del panel de Mostrador Ágil" loading="lazy" decoding="async" />
+        <div class="comp__antes"><img src="/img/wire-balcao.webp" width="1600" height="1000" alt="Boceto del mismo panel en cajas grises" loading="lazy" decoding="async" /></div>
+        <span class="comp__etq comp__etq--antes">Boceto</span>
+        <span class="comp__etq comp__etq--depois">Al aire</span>
+        <span class="comp__alca" aria-hidden="true"><svg class="ico"><use href="#u-esq-v"/></svg><svg class="ico"><use href="#u-dir-v"/></svg></span>
+        <input class="comp__range" type="range" min="0" max="100" step="1" value="50" aria-label="Comparar el boceto con la versión al aire" />
+      </div>
+      <p class="comp__legenda"><span data-camada="texto">Arrastra para ver el proceso</span><span data-camada="texto">Arrastra / flechas</span></p>
+    </div>
+  </div>
+</section>
